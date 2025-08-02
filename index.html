@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVR 亗 Clavary Clan メ</title>
+    <link rel="shortcut icon" href="./Logo.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="bg-white shadow-md">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="./index.html" class="text-2xl font-bold text-red-600">CVR 亗</a>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#Home" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900 hover:text-blue-600">Home</a>
+                    <a href="#Book" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900 hover:text-blue-600">Book Your Slot</a>
+                    <a href="#Contact" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900 hover:text-blue-600">Contact</a>
+                </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center sm:hidden">
+                <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-white hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-white">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+                </div>
+            </div>
+            </div>
+
+            <!-- Mobile Menu (Hidden by default) -->
+            <div id="mobile-menu" class="sm:hidden hidden px-4 pb-4 space-y-1">
+            <a href="#" class="block text-base font-medium text-gray-700 hover:bg-gray-200 px-3 py-2 rounded-md">Home</a>
+            <a href="#" class="block text-base font-medium text-gray-700 hover:bg-gray-200 px-3 py-2 rounded-md">About</a>
+            <a href="#" class="block text-base font-medium text-gray-700 hover:bg-gray-200 px-3 py-2 rounded-md">Services</a>
+            <a href="#" class="block text-base font-medium text-gray-700 hover:bg-gray-200 px-3 py-2 rounded-md">Contact</a>
+            </div>
+        </nav>
+
+    </header>
+    <main>
+        <section id="Home" class="heroSection">
+            <div class="about-us">
+                <h2>CVR亗 Calavary <span>Clan</span> メ</h2>
+                <div class="contentabout">
+                    <p>Founded in 2019 by Meelai Ninguang and Helen. A very Friendly and frank PuBG clan</p>
+                    <p><span>15+</span> Active Members on the Clan</p>
+                </div>
+            </div>
+        </section>
+        <article>
+            <section id="Book">
+
+            <h1><span>Book</span> With Us </h1>
+            <div class="flex-form">
+                <div class="bookwithUs">
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdz2zYmojFEU3qgadJKN2rPLQAIePWJ9TK3zpOoPlZ3dlAgGg/viewform?embedded=true" 
+                 frameborder="0" marginwidth="0" scrolling="yes"></iframe>
+            </div>
+            <div class="form">
+                <form id="Contact" action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
+        <!-- Required for Web3Forms -->
+                <input type="hidden" name="access_key" value="60d09618-e30b-4a13-960c-ed0480962baf" />
+                        <h2 style="color: rgb(59, 56, 56); font-weight: bold;">Contact Us</h2>
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                    <input type="text" name="name" id="name" required
+                        class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
+                </div>
+
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                    <input type="email" name="email" id="email" required
+                        class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" />
+                </div>
+
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                    <textarea name="message" id="message" rows="2" required
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"></textarea>
+                </div>
+
+                <button type="submit"
+                        class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition">
+                    Send Message
+                </button>
+                </form>
+            </div>
+        </section>
+        </article>
+    </main>
+</body>
+<script src="./main.js"></script>
+</html>
